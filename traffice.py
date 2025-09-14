@@ -32,11 +32,11 @@ ENCRYPT_KEY = "xxx"  # Replace with your encryption key if needed
 START_DELAY_BETWEEN_PROFILES = 10  # 🔧 Seconds to wait between starting profiles
 
 # Timer Configuration
-AUTO_STOP_MINUTES = 5  # 🔧 CHANGE THIS: Minutes before auto-stop
+AUTO_STOP_MINUTES = 4  # 🔧 CHANGE THIS: Minutes before auto-stop
                        # Examples: 1 = 1 minute, 5 = 5 minutes, 10 = 10 minutes, 30 = 30 minutes
 
 # Cycle/Loop Configuration
-TOTAL_CYCLES = 3       # 🔧 How many times to run the whole program (0 = infinite loop)
+TOTAL_CYCLES = 10       # 🔧 How many times to run the whole program (0 = infinite loop)
 WAIT_BETWEEN_CYCLES = 5  # 🔧 Minutes to wait between cycles after browsers close
                          # Examples: 1 = 1 minute, 5 = 5 minutes, 10 = 10 minutes
 
